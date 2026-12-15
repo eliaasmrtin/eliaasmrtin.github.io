@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elías Martín Kabbabe — Portfolio Técnico</title>
+  <meta
+    name="description"
+    content="Portfolio técnico de Elías Martín Kabbabe. Estudiante de 2º de Bachillerato de Investigación y Excelencia (BIE) en Soria, enfocado en Ingeniería Informática, Matemáticas, Criptografía aplicada, IoT, Linux, IA y desarrollo web."
+  />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Elías Martín Kabbabe — Portfolio Técnico" />
+  <meta
+    property="og:description"
+    content="Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
+  />
+  <meta property="og:url" content="https://eliaasmrtin.github.io/" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309090b'/%3E%3Crect x='1' y='1' width='30' height='30' rx='7' fill='none' stroke='%236366f1' stroke-opacity='0.45' stroke-width='1.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f4f5' font-family='monospace' font-size='13' font-weight='700'%3E%3E_%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Prevent theme flash before stylesheet loads -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts: Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Elías Martín Kabbabe">
+        <span class="brand-prompt" aria-hidden="true">&gt;_</span>
+        <span class="brand-name">eliaasmrtin</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn mono-btn"
+          id="lang-toggle"
+          aria-label="Cambiar idioma a inglés"
+          title="ES / EN"
+        >
+          <span id="lang-label">EN</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Cambiar tema claro/oscuro"
+          title="Tema"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Abrir menú"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero / Presentación -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="eyebrow reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="mono" data-i18n="hero.badge">Soria, España · BIE / PIIECYL</span>
+        </div>
+
+        <h1 class="hero-title reveal">Elías Martín Kabbabe</h1>
+
+        <p class="hero-subtitle reveal" data-i18n="hero.subtitle">
+          Estudiante de 2º de Bachillerato de Investigación y Excelencia (BIE) en Soria, enfocado en Ingeniería Informática y Matemáticas. Criptografía aplicada, IoT, Linux, IA y desarrollo web.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#proyectos" class="btn btn-primary">
+            <span data-i18n="hero.cta.projects">Ver proyectos</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"></path>
+            </svg>
+          </a>
+
+          <a
+            href="https://github.com/eliaasmrtin"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+            <span>GitHub</span>
+          </a>
+
+          <a href="#contacto" class="btn btn-secondary" data-i18n="hero.cta.contact">
+            Contacto
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Proyectos Destacados -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index mono">01 //</span>
+          <div>
+            <h2 class="section-title" data-i18n="projects.title">Proyectos Destacados</h2>
+            <p class="section-desc" data-i18n="projects.subtitle">
+              Investigación aplicada, sistemas distribuidos, automatización con IA y prototipado físico.
+            </p>
+          </div>
+        </header>
+
+        <div class="projects-layout">
+          <!-- Proyecto 1 (Destacado) -->
+          <article class="project-card project-featured reveal" tabindex="0">
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="featured-badge mono">
+                  <span class="badge-dot" aria-hidden="true"></span>
+                  <span data-i18n="p1.badge">Destacado</span>
+                </span>
+                <span class="mono muted-meta">BIE / PIIECYL · EIFAB (UVa)</span>
+              </div>
+
+              <h3 class="project-title" data-i18n="p1.title">
+                Criptografía RSA en nodos IoT agroforestales (BIE / PIIECYL)
+              </h3>
+
+              <p class="project-desc" data-i18n="p1.desc">
+                Investigación aplicada junto a la EIFAB (Universidad de Valladolid) evaluando escalabilidad (1024/2048/4096 bits), rendimiento y defensa frente a ataques (Sniffing, MitM, inyección y DoS) sobre Raspberry Pi 5, Heltec WiFi LoRa 32 V4 (ESP32-S3) y sensor BME280.
+              </p>
+
+              <ul class="tag-list" aria-label="Tecnologías">
+                <li class="tag">Python</li>
+                <li class="tag">RSA-OAEP</li>
+                <li class="tag">Raspberry Pi 5</li>
+                <li class="tag">LoRa</li>
+                <li class="tag">Wireshark</li>
+                <li class="tag">Flask</li>
+              </ul>
+            </div>
+
+            <!-- Espacio preparado para gráfica/captura real -->
+            <div class="project-media" aria-label="Vista previa técnica de Criptografía RSA en nodos IoT">
+              <!-- Para mostrar tu captura o gráfica real, guarda la imagen en assets/images/rsa-iot.png y descomenta la línea inferior:
+              <img src="assets/images/rsa-iot.png" alt="Benchmark RSA en nodos IoT agroforestales" loading="lazy" />
+              -->
+              <div class="media-placeholder">
+                <svg viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="16" y="16" width="388" height="228" rx="10" stroke="currentColor" stroke-opacity="0.14" stroke-width="1"/>
+                  <line x1="16" y1="48" x2="404" y2="48" stroke="currentColor" stroke-opacity="0.1"/>
+                  <circle cx="34" cy="32" r="4" fill="#10b981" fill-opacity="0.8"/>
+                  <text x="48" y="36" fill="currentColor" fill-opacity="0.65" font-family="JetBrains Mono, monospace" font-size="10">rsa-oaep // benchmark_latencia_ms</text>
+
+                  <!-- Node diagram -->
+                  <rect x="34" y="68" width="96" height="44" rx="6" stroke="#6366f1" stroke-opacity="0.6" fill="#6366f1" fill-opacity="0.08"/>
+                  <text x="82" y="88" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="JetBrains Mono, monospace" font-size="9.5">ESP32-S3</text>
+                  <text x="82" y="102" text-anchor="middle" fill="currentColor" fill-opacity="0.5" font-family="JetBrains Mono, monospace" font-size="8">LoRa + BME280</text>
+
+                  <path d="M134 90h66" stroke="#6366f1" stroke-opacity="0.55" stroke-dasharray="4 4"/>
+                  <rect x="204" y="68" width="104" height="44" rx="6" stroke="#10b981" stroke-opacity="0.55" fill="#10b981" fill-opacity="0.06"/>
+                  <text x="256" y="88" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="JetBrains Mono, monospace" font-size="9.5">RPi 5 Gateway</text>
+                  <text x="256" y="102" text-anchor="middle" fill="currentColor" fill-opacity="0.5" font-family="JetBrains Mono, monospace" font-size="8">Flask + RSA</text>
+
+                  <path d="M312 90h30" stroke="currentColor" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+                  <rect x="344" y="74" width="42" height="32" rx="5" stroke="currentColor" stroke-opacity="0.25"/>
+                  <text x="365" y="93" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="JetBrains Mono, monospace" font-size="8.5">PCAP</text>
+
+                  <!-- Key-size bars -->
+                  <text x="34" y="144" fill="currentColor" fill-opacity="0.55" font-family="JetBrains Mono, monospace" font-size="9">1024-bit</text>
+                  <rect x="98" y="135" width="90" height="10" rx="3" fill="#6366f1" fill-opacity="0.45"/>
+
+                  <text x="34" y="172" fill="currentColor" fill-opacity="0.55" font-family="JetBrains Mono, monospace" font-size="9">2048-bit</text>
+                  <rect x="98" y="163" width="168" height="10" rx="3" fill="#6366f1" fill-opacity="0.7"/>
+
+                  <text x="34" y="200" fill="currentColor" fill-opacity="0.55" font-family="JetBrains Mono, monospace" font-size="9">4096-bit</text>
+                  <rect x="98" y="191" width="276" height="10" rx="3" fill="#818cf8" fill-opacity="0.9"/>
+
+                  <text x="34" y="228" fill="currentColor" fill-opacity="0.4" font-family="JetBrains Mono, monospace" font-size="8.5">Sniffing · MitM · Inyección · DoS</text>
+                </svg>
+                <span class="media-slot-label mono" data-i18n="media.slot">assets/images/rsa-iot.png</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sub-grid de proyectos 2, 3 y 4 -->
+          <div class="projects-grid">
+            <!-- Proyecto 2 -->
+            <article class="project-card reveal" tabindex="0">
+              <div class="project-media" aria-label="Vista previa de Tu Aliado Digital">
+                <!-- Para añadir tu captura real:
+                <img src="assets/images/tu-aliado-digital.png" alt="Captura de Tu Aliado Digital" loading="lazy" />
+                -->
+                <div class="media-placeholder">
+                  <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="16" y="16" width="288" height="168" rx="8" stroke="currentColor" stroke-opacity="0.14"/>
+                    <line x1="16" y1="42" x2="304" y2="42" stroke="currentColor" stroke-opacity="0.1"/>
+                    <circle cx="30" cy="29" r="3" fill="currentColor" fill-opacity="0.28"/>
+                    <circle cx="40" cy="29" r="3" fill="currentColor" fill-opacity="0.28"/>
+                    <circle cx="50" cy="29" r="3" fill="currentColor" fill-opacity="0.28"/>
+                    <rect x="86" y="23" width="148" height="12" rx="4" fill="currentColor" fill-opacity="0.06"/>
+                    <rect x="32" y="58" width="150" height="14" rx="4" fill="#6366f1" fill-opacity="0.35"/>
+                    <rect x="32" y="80" width="220" height="8" rx="3" fill="currentColor" fill-opacity="0.14"/>
+                    <rect x="32" y="94" width="180" height="8" rx="3" fill="currentColor" fill-opacity="0.1"/>
+                    <rect x="32" y="118" width="78" height="48" rx="6" stroke="currentColor" stroke-opacity="0.15" fill="currentColor" fill-opacity="0.03"/>
+                    <rect x="121" y="118" width="78" height="48" rx="6" stroke="currentColor" stroke-opacity="0.15" fill="currentColor" fill-opacity="0.03"/>
+                    <rect x="210" y="118" width="78" height="48" rx="6" stroke="#6366f1" stroke-opacity="0.4" fill="#6366f1" fill-opacity="0.08"/>
+                  </svg>
+                  <span class="media-slot-label mono">assets/images/tu-aliado-digital.png</span>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h3 class="project-title" data-i18n="p2.title">Tu Aliado Digital</h3>
+                  <a
+                    href="https://eliaasmrtin.github.io/tualiadodigital/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link mono"
+                    data-i18n="p2.link"
+                  >
+                    Ver sitio ↗
+                  </a>
+                </div>
+
+                <p class="project-desc" data-i18n="p2.desc">
+                  Proyecto propio de diseño y desarrollo web para negocios locales de Soria (demos reales de hostelería, barberías y automatización con IA).
+                </p>
+
+                <ul class="tag-list" aria-label="Tecnologías">
+                  <li class="tag">HTML/CSS/JS</li>
+                  <li class="tag">SEO Local</li>
+                  <li class="tag" data-i18n="p2.tag.design">Diseño Web</li>
+                  <li class="tag" data-i18n="p2.tag.ai">IA</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Proyecto 3 -->
+            <article class="project-card reveal" tabindex="0">
+              <div class="project-media" aria-label="Vista previa de flipping_bot">
+                <!-- Para añadir tu captura real:
+                <img src="assets/images/flipping-bot.png" alt="Captura de flipping_bot" loading="lazy" />
+                -->
+                <div class="media-placeholder">
+                  <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="16" y="16" width="288" height="168" rx="8" stroke="currentColor" stroke-opacity="0.14"/>
+                    <text x="32" y="40" fill="#10b981" fill-opacity="0.85" font-family="JetBrains Mono, monospace" font-size="9.5">$ python3 flipping_bot.py</text>
+                    <rect x="32" y="54" width="76" height="32" rx="5" stroke="currentColor" stroke-opacity="0.2"/>
+                    <text x="70" y="74" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="JetBrains Mono, monospace" font-size="8.5">IMAP / RSS</text>
+
+                    <path d="M112 70h26" stroke="currentColor" stroke-opacity="0.3"/>
+                    <rect x="142" y="54" width="76" height="32" rx="5" stroke="#6366f1" stroke-opacity="0.55" fill="#6366f1" fill-opacity="0.1"/>
+                    <text x="180" y="74" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="JetBrains Mono, monospace" font-size="8.5">Gemini API</text>
+
+                    <path d="M222 70h16" stroke="currentColor" stroke-opacity="0.3"/>
+                    <rect x="242" y="54" width="46" height="32" rx="5" stroke="#10b981" stroke-opacity="0.5" fill="#10b981" fill-opacity="0.08"/>
+                    <text x="265" y="74" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="JetBrains Mono, monospace" font-size="8.5">TG</text>
+
+                    <rect x="32" y="104" width="256" height="62" rx="6" fill="currentColor" fill-opacity="0.03" stroke="currentColor" stroke-opacity="0.1"/>
+                    <text x="44" y="124" fill="currentColor" fill-opacity="0.55" font-family="JetBrains Mono, monospace" font-size="8.5">[SQLite] dedup_hash=ok</text>
+                    <text x="44" y="140" fill="#10b981" fill-opacity="0.85" font-family="JetBrains Mono, monospace" font-size="8.5">[AI] score=9.2/10 · legit_verified</text>
+                    <text x="44" y="156" fill="currentColor" fill-opacity="0.5" font-family="JetBrains Mono, monospace" font-size="8.5">[Alert] → Telegram sent</text>
+                  </svg>
+                  <span class="media-slot-label mono">assets/images/flipping-bot.png</span>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h3 class="project-title" data-i18n="p3.title">
+                    Bot Cazachollos con IA (flipping_bot)
+                  </h3>
+                </div>
+
+                <p class="project-desc" data-i18n="p3.desc">
+                  Sistema en Python en Ubuntu que monitoriza ofertas mediante IMAP, RSS y APIs, analiza chollos y estafas con Google Gemini API y envía alertas a Telegram.
+                </p>
+
+                <ul class="tag-list" aria-label="Tecnologías">
+                  <li class="tag">Python</li>
+                  <li class="tag">Gemini API</li>
+                  <li class="tag">SQLite</li>
+                  <li class="tag">Telegram Bot</li>
+                  <li class="tag">Linux</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Proyecto 4 -->
+            <article class="project-card reveal" tabindex="0">
+              <div class="project-media" aria-label="Vista previa de Diseño CAD e Impresión 3D Funcional">
+                <!-- Para añadir tu captura real:
+                <img src="assets/images/cad-3d.png" alt="Pieza y carcasa estanca diseñada en CAD" loading="lazy" />
+                -->
+                <div class="media-placeholder">
+                  <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="16" y="16" width="288" height="168" rx="8" stroke="currentColor" stroke-opacity="0.14"/>
+                    <!-- Isometric enclosure wireframe -->
+                    <polygon points="160,44 232,78 160,112 88,78" stroke="#6366f1" stroke-opacity="0.65" fill="#6366f1" fill-opacity="0.08"/>
+                    <polygon points="88,78 160,112 160,156 88,122" stroke="currentColor" stroke-opacity="0.35" fill="currentColor" fill-opacity="0.03"/>
+                    <polygon points="232,78 160,112 160,156 232,122" stroke="currentColor" stroke-opacity="0.45" fill="currentColor" fill-opacity="0.05"/>
+                    <ellipse cx="160" cy="78" rx="22" ry="11" stroke="#10b981" stroke-opacity="0.6" stroke-dasharray="3 3"/>
+                    <text x="32" y="168" fill="currentColor" fill-opacity="0.45" font-family="JetBrains Mono, monospace" font-size="8.5">PETG / PLA · IP-enclosure · 0.2mm</text>
+                  </svg>
+                  <span class="media-slot-label mono">assets/images/cad-3d.png</span>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h3 class="project-title" data-i18n="p4.title">
+                    Diseño CAD e Impresión 3D Funcional
+                  </h3>
+                </div>
+
+                <p class="project-desc" data-i18n="p4.desc">
+                  Diseño y fabricación en PETG y PLA de carcasas estancas para electrónica en exterior y piezas técnicas a medida.
+                </p>
+
+                <ul class="tag-list" aria-label="Tecnologías">
+                  <li class="tag" data-i18n="p4.tag.3d">Impresión 3D</li>
+                  <li class="tag">PETG</li>
+                  <li class="tag">CAD</li>
+                  <li class="tag" data-i18n="p4.tag.proto">Prototipado</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Stack Técnico -->
+    <section class="section" id="stack">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index mono">02 //</span>
+          <div>
+            <h2 class="section-title" data-i18n="stack.title">Stack Técnico</h2>
+            <p class="section-desc" data-i18n="stack.subtitle">
+              Herramientas, sistemas y competencias técnicas con las que construyo y experimento a diario.
+            </p>
+          </div>
+        </header>
+
+        <ul class="stack-grid">
+          <li class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c-2.5 0-4 1-4 3v2h5v1H7c-2 0-3.5 1.5-3.5 3.5S5 16 7 16h1v-2c0-1.5 1.2-2.5 3-2.5h4c1.5 0 2.5-1 2.5-2.5V6c0-2-1.5-3-3.5-3z"></path>
+                <path d="M12 21c2.5 0 4-1 4-3v-2h-5v-1h6c2 0 3.5-1.5 3.5-3.5S19 8 17 8h-1v2c0 1.5-1.2 2.5-3 2.5H9c-1.5 0-2.5 1-2.5 2.5V18c0 2 1.5 3 3.5 3z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="stack-name">Python</h3>
+              <p class="stack-detail mono" data-i18n="stack.python">Criptografía · IA · Bots</p>
+            </div>
+          </li>
+
+          <li class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+            </div>
+            <div>
+              <h3 class="stack-name">Ubuntu/Linux (Bash)</h3>
+              <p class="stack-detail mono" data-i18n="stack.linux">CLI · Servicios · Automatización</p>
+            </div>
+          </li>
+
+          <li class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h3 class="stack-name">HTML/CSS/JS</h3>
+              <p class="stack-detail mono" data-i18n="stack.web">Frontend · SEO Local</p>
+            </div>
+          </li>
+
+          <li class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="18" r="3"></circle>
+                <circle cx="6" cy="6" r="3"></circle>
+                <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                <line x1="6" y1="9" x2="6" y2="21"></line>
+              </svg>
+            </div>
+            <div>
+              <h3 class="stack-name">Git &amp; GitHub</h3>
+              <p class="stack-detail mono" data-i18n="stack.git">Control de versiones · Pages</p>
+            </div>
+          </li>
+
+          <li class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="6" rx="2"></rect>
+                <rect x="2" y="14" width="20" height="6" rx="2"></rect>
+                <line x1="6" y1="7" x2="6.01" y2="7"></line>
+                <line x1="6" y1="17" x2="6.01" y2="17"></line>
+              </svg>
+            </div>
+            <div>
+              <h3 class="stack-name" data-i18n="stack.flask.name">Flask/Redes</h3>
+              <p class="stack-detail mono" data-i18n="stack.flask">APIs · Wireshark · Seguridad</p>
+            </div>
+          </li>
+
+          <li class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="stack-name">Raspberry Pi &amp; ESP32</h3>
+              <p class="stack-detail mono" data-i18n="stack.iot">LoRa · Sensores · Edge IoT</p>
+            </div>
+          </li>
+
+          <li class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L3 7l9 5 9-5-9-5z"></path>
+                <path d="M3 12l9 5 9-5"></path>
+                <path d="M3 17l9 5 9-5"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="stack-name" data-i18n="stack.3d.name">Impresión 3D</h3>
+              <p class="stack-detail mono" data-i18n="stack.3d">CAD · PETG / PLA · Carcasas</p>
+            </div>
+          </li>
+
+          <li class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3.6 9h16.8M3.6 15h16.8"></path>
+                <path d="M12 3a14.5 14.5 0 0 1 0 18 14.5 14.5 0 0 1 0-18z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="stack-name" data-i18n="stack.lang.name">Inglés C1 (Cambridge)</h3>
+              <p class="stack-detail mono" data-i18n="stack.lang">Documentación · Técnico</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Contacto -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index mono">03 //</span>
+          <div>
+            <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
+            <p class="section-desc" data-i18n="contact.subtitle">
+              Abierto a colaboraciones técnicas, proyectos de investigación, desarrollo web y retos de ingeniería.
+            </p>
+          </div>
+        </header>
+
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="mono contact-label" data-i18n="contact.label">Directo</span>
+            <p class="contact-lead" data-i18n="contact.lead">
+              ¿Hablamos sobre criptografía, IoT, automatización o desarrollo web?
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <!-- Sustituye contacto@eliaasmrtin.dev por tu correo real -->
+            <div class="email-group">
+              <a
+                href="mailto:contacto@eliaasmrtin.dev"
+                class="btn btn-primary"
+                id="email-link"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>contacto@eliaasmrtin.dev</span>
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-secondary mono"
+                id="copy-email"
+                data-email="contacto@eliaasmrtin.dev"
+                data-i18n="contact.copy"
+              >
+                Copiar
+              </button>
+            </div>
+
+            <a
+              href="https://github.com/eliaasmrtin"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              <span>github.com/eliaasmrtin</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono">© 2026 Elías Martín Kabbabe</p>
+      <a href="#top" class="back-to-top mono" data-i18n="footer.top">↑ Arriba</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
