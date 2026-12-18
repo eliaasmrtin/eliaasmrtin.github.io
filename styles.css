@@ -584,16 +584,6 @@ button {
   max-height: 240px;
 }
 
-.media-slot-label {
-  position: absolute;
-  right: 10px;
-  bottom: 8px;
-  font-size: 0.6875rem;
-  color: var(--text-muted);
-  opacity: 0.75;
-  pointer-events: none;
-}
-
 .project-body {
   display: flex;
   flex-direction: column;
@@ -666,15 +656,15 @@ button {
 /* Stack Grid */
 .stack-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
 }
 
 .stack-card {
   display: flex;
   align-items: flex-start;
-  gap: 14px;
-  padding: 18px;
+  gap: 12px;
+  padding: 16px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border);
   background-color: var(--bg-elevated);
@@ -688,8 +678,8 @@ button {
 }
 
 .stack-icon {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 8px;
   border: 1px solid var(--border);
   background-color: var(--bg);
@@ -701,14 +691,15 @@ button {
 }
 
 .stack-icon svg {
-  width: 18px;
-  height: 18px;
+  width: 17px;
+  height: 17px;
 }
 
 .stack-name {
   margin: 0 0 4px;
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   font-weight: 600;
+  line-height: 1.3;
   letter-spacing: -0.01em;
 }
 
@@ -820,6 +811,12 @@ button {
 }
 
 /* Responsive Breakpoints */
+@media (max-width: 1080px) {
+  .stack-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 980px) {
   .project-featured {
     grid-template-columns: 1fr;
@@ -832,10 +829,6 @@ button {
   }
 
   .projects-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .stack-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
