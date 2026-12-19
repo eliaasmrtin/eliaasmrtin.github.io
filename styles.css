@@ -37,27 +37,27 @@
 }
 
 [data-theme='light'] {
-  --bg: #fafafa;
+  --bg: #f1f2f5;
   --bg-elevated: #ffffff;
-  --bg-hover: #f4f4f5;
-  --bg-header: rgba(250, 250, 250, 0.82);
-  --border: rgba(0, 0, 0, 0.08);
-  --border-hover: rgba(0, 0, 0, 0.16);
+  --bg-hover: #f4f4f6;
+  --bg-header: rgba(241, 242, 245, 0.86);
+  --border: rgba(9, 9, 11, 0.22);
+  --border-hover: rgba(9, 9, 11, 0.45);
   --text: #09090b;
-  --text-secondary: #52525b;
+  --text-secondary: #3f3f46;
   --text-muted: #52525b;
   --accent: #4f46e5;
-  --accent-soft: #4338ca;
-  --accent-bg: rgba(79, 70, 229, 0.08);
-  --accent-border: rgba(79, 70, 229, 0.24);
-  --status: #059669;
-  --status-bg: rgba(5, 150, 105, 0.1);
-  --grid-line: rgba(0, 0, 0, 0.05);
-  --spotlight: rgba(79, 70, 229, 0.05);
+  --accent-soft: #3730a3;
+  --accent-bg: rgba(79, 70, 229, 0.1);
+  --accent-border: rgba(79, 70, 229, 0.36);
+  --status: #047857;
+  --status-bg: rgba(4, 120, 87, 0.14);
+  --grid-line: rgba(9, 9, 11, 0.1);
+  --spotlight: rgba(79, 70, 229, 0.06);
   --btn-primary-bg: #09090b;
-  --btn-primary-text: #fafafa;
+  --btn-primary-text: #ffffff;
   --btn-primary-hover: #27272a;
-  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 2px 6px rgba(9, 9, 11, 0.06), 0 1px 2px rgba(9, 9, 11, 0.05);
 }
 
 /* Reset & Base */
@@ -694,6 +694,7 @@ button {
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
   background-color: var(--bg-elevated);
+  box-shadow: var(--shadow-card);
 }
 
 .about-list {
@@ -778,6 +779,7 @@ button {
   border-radius: var(--radius-md);
   border: 1px solid var(--border);
   background-color: var(--bg-elevated);
+  box-shadow: var(--shadow-card);
   transition: border-color var(--transition), background-color var(--transition), transform var(--transition);
 }
 
@@ -832,6 +834,7 @@ button {
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
   background-color: var(--bg-elevated);
+  box-shadow: var(--shadow-card);
 }
 
 .contact-label {
@@ -910,6 +913,27 @@ button {
 
 [data-theme='light'] .tech-modal::backdrop {
   background: rgba(9, 9, 11, 0.45);
+}
+
+[data-theme='light'] .tech-modal-card {
+  box-shadow: 0 20px 50px rgba(9, 9, 11, 0.18);
+}
+
+[data-theme='light'] .project-media {
+  background-color: #f6f6f9;
+}
+
+[data-theme='light'] .tag {
+  background-color: #f4f4f6;
+  border-color: rgba(9, 9, 11, 0.18);
+  color: #27272a;
+}
+
+[data-theme='light'] .media-placeholder svg rect[stroke-opacity='0.14'],
+[data-theme='light'] .media-placeholder svg rect[stroke-opacity='0.15'],
+[data-theme='light'] .media-placeholder svg rect[stroke-opacity='0.1'],
+[data-theme='light'] .media-placeholder svg line[stroke-opacity='0.1'] {
+  stroke-opacity: 0.28;
 }
 
 .tech-modal-card {
