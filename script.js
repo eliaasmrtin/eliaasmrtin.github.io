@@ -25,10 +25,15 @@
         'Investigación aplicada, sistemas distribuidos, automatización con IA y prototipado físico.',
       'p1.badge': 'Destacado',
       'p1.title': 'Criptografía RSA en nodos IoT agroforestales',
-      'p1.disclaimer': '* diagrama conceptual · datos reales en ene. 2027',
+      'p1.disclaimer': '* diagrama conceptual · resultados experimentales en curso',
       'p1.attacks': 'Sniffing · MitM · Inyección · DoS',
+      'p1.summary.btn': 'Resumen técnico',
       'p1.desc':
         'Investigación aplicada junto a la EIFAB (Universidad de Valladolid) y candidatura PIIECYL sobre escalabilidad (1024/2048/4096 bits), rendimiento y auditoría de ataques (Sniffing, MitM, inyección y DoS) en Raspberry Pi 5, Heltec WiFi LoRa 32 V4 (ESP32-S3) y BME280.',
+      'repo.link': 'Ver repo ↗',
+      'pos.title': 'Personal OS',
+      'pos.desc':
+        'Workspace PWA full-stack de productividad y estudio con editor de apuntes (LaTeX/KaTeX), visor PDF integrado, flashcards con repetición espaciada FSRS-5, agente IA y sincronización mediante Google OAuth sobre Supabase.',
       'p2.title': 'Tu Aliado Digital',
       'p2.link': 'Ver sitio ↗',
       'p2.desc':
@@ -36,7 +41,7 @@
       'p2.tag.ai': 'IA',
       'p3.title': 'Bot Cazachollos con IA (flipping_bot)',
       'p3.desc':
-        'Sistema modular en Python sobre Ubuntu que monitoriza ofertas mediante IMAP, RSS y APIs, filtra oportunidades reales con Google Gemini API y envía alertas a Telegram.',
+        'Sistema modular en Python sobre Ubuntu que recopila ofertas vía IMAP, RSS y APIs, deduplica con SQLite, filtra oportunidades con Google Gemini API (JSON estructurado) y se automatiza con GitHub Actions (2 ejecuciones diarias) enviando alertas a Telegram.',
       'p4.title': 'Diseño CAD e Impresión 3D Funcional',
       'p4.desc':
         'Diseño y fabricación aditiva en PETG y PLA de carcasas estancas para electrónica en exterior y prototipado técnico.',
@@ -47,9 +52,9 @@
       'about.edu.value':
         'Bachillerato de Investigación y Excelencia (BIE), IES Politécnico de Soria · Colaboración con la EIFAB (Universidad de Valladolid) y candidatura PIIECYL.',
       'about.goal.label': '2027 · Objetivo',
-      'about.goal.value': 'Rumbo a Ingeniería Informática / Matemáticas.',
+      'about.goal.value': 'Rumbo al Grado / Doble Grado en Ingeniería Informática y Matemáticas (Unizar).',
       'about.lang.label': 'Idiomas',
-      'about.lang.value': 'Español (nativo) · Inglés (preparando Cambridge C1 Advanced).',
+      'about.lang.value': 'Español (nativo) · Inglés: B2 certificado, preparando Cambridge C1 Advanced.',
       'about.human':
         '«Fuera de la pantalla juego al balonmano en Soria y disfruto entendiendo cómo funcionan las cosas desde el hardware hasta el código.»',
       'about.cv.view': 'Ver CV ↗',
@@ -59,17 +64,33 @@
         'Herramientas, sistemas y competencias técnicas con las que construyo y experimento a diario.',
       'stack.python': 'Criptografía · IA · Bots',
       'stack.linux': 'Ubuntu · CLI · Automatización',
-      'stack.html': 'Semántica · Accesibilidad',
-      'stack.css': 'Responsive · Diseño UI',
-      'stack.js': 'ES6+ · DOM · Interactividad',
-      'stack.git': 'Control de versiones · Pages',
+      'stack.frontend.name': 'Frontend / Web',
+      'stack.frontend': 'HTML5 · CSS3 · JavaScript',
+      'stack.next': 'Tailwind CSS · PWA · OAuth',
+      'stack.data': 'REST · Gemini · Telegram Bot',
+      'stack.git': 'Actions · Pages · Versionado',
       'stack.flask.name': 'Flask / Redes',
-      'stack.flask': 'APIs · Wireshark · Seguridad',
-      'stack.iot': 'LoRa · Sensores · Edge IoT',
+      'stack.flask': 'Wireshark · ApacheBench · RSA',
+      'stack.iot': 'LoRa · Sensores · BME280',
       'stack.3d.name': 'Impresión 3D',
       'stack.3d': 'CAD · PETG / PLA · Carcasas',
-      'stack.lang.name': 'Inglés (nivel avanzado)',
-      'stack.lang': 'Documentación · Técnico',
+      'modal.eyebrow': 'BIE · Fase 1 · Red local aislada',
+      'modal.title': 'Resumen técnico — Auditoría experimental',
+      'modal.intro':
+        'Resultados iniciales obtenidos sobre el banco de pruebas aislado (Raspberry Pi 5, Heltec WiFi LoRa 32 V4 ESP32-S3, sensor BME280 y servidor Flask) antes de aplicar cifrado extremo a extremo.',
+      'modal.m1.label': 'Sniffing pasivo · Wireshark',
+      'modal.m1.val': '27,7 °C / 38 %',
+      'modal.m1.desc': 'Lectura en texto plano interceptada directamente en la captura PCAP.',
+      'modal.m2.label': 'Inyección · Flask',
+      'modal.m2.val': '99,9 °C',
+      'modal.m2.desc': 'Dato falso aceptado por el endpoint sin firma ni verificación criptográfica.',
+      'modal.m3.label': 'Estrés DoS · ApacheBench',
+      'modal.m3.val': '552,92 req/s',
+      'modal.m3.desc': 'Tasa de peticiones sostenida sobre la pasarela en red local aislada.',
+      'modal.note':
+        'Fase 2 en curso: benchmarks de latencia y CPU con RSA-OAEP (1024 / 2048 / 4096 bits).',
+      'modal.close': 'Cerrar',
+      'aria.modal.close': 'Cerrar resumen técnico',
       'contact.title': 'Contacto',
       'contact.subtitle':
         'Abierto a colaboraciones técnicas, proyectos de investigación, desarrollo web y retos de ingeniería.',
@@ -101,10 +122,15 @@
         'Applied research, distributed systems, AI automation, and physical prototyping.',
       'p1.badge': 'Featured',
       'p1.title': 'RSA Cryptography on Agroforestry IoT Nodes',
-      'p1.disclaimer': '* conceptual diagram · real data in Jan. 2027',
+      'p1.disclaimer': '* conceptual diagram · experimental results in progress',
       'p1.attacks': 'Sniffing · MitM · Injection · DoS',
+      'p1.summary.btn': 'Technical summary',
       'p1.desc':
         'Applied research with EIFAB (University of Valladolid) and PIIECYL candidacy evaluating scalability (1024/2048/4096-bit), performance, and attack auditing (Sniffing, MitM, injection, and DoS) on Raspberry Pi 5, Heltec WiFi LoRa 32 V4 (ESP32-S3), and BME280.',
+      'repo.link': 'View repo ↗',
+      'pos.title': 'Personal OS',
+      'pos.desc':
+        'Full-stack PWA workspace for productivity and studying featuring a LaTeX/KaTeX note editor, built-in PDF viewer, FSRS-5 spaced-repetition flashcards, an AI agent, and Google OAuth sync powered by Supabase.',
       'p2.title': 'Tu Aliado Digital',
       'p2.link': 'Live site ↗',
       'p2.desc':
@@ -112,7 +138,7 @@
       'p2.tag.ai': 'AI',
       'p3.title': 'AI Deal Hunter Bot (flipping_bot)',
       'p3.desc':
-        'Modular Python system on Ubuntu that monitors deals via IMAP, RSS, and APIs, filters real opportunities with the Google Gemini API, and sends alerts to Telegram.',
+        'Modular Python system on Ubuntu that gathers deals via IMAP, RSS, and APIs, deduplicates with SQLite, filters opportunities with Google Gemini API (structured JSON), and runs automatically via GitHub Actions (2 daily runs) with Telegram alerts.',
       'p4.title': 'CAD Design & Functional 3D Printing',
       'p4.desc':
         'Design and additive manufacturing in PETG and PLA of weatherproof enclosures for outdoor electronics and technical prototyping.',
@@ -123,9 +149,9 @@
       'about.edu.value':
         'Research & Excellence Baccalaureate (BIE), IES Politécnico de Soria · Research collaboration with EIFAB (University of Valladolid) and PIIECYL candidacy.',
       'about.goal.label': '2027 · Goal',
-      'about.goal.value': 'Heading toward Computer Engineering / Mathematics.',
+      'about.goal.value': 'Heading toward Computer Engineering / Mathematics (Unizar).',
       'about.lang.label': 'Languages',
-      'about.lang.value': 'Spanish (native) · English (preparing for Cambridge C1 Advanced).',
+      'about.lang.value': 'Spanish (native) · English: certified B2, preparing for Cambridge C1 Advanced.',
       'about.human':
         '“Away from the screen I play handball in Soria and enjoy understanding how things work from hardware all the way up to code.”',
       'about.cv.view': 'View CV ↗',
@@ -135,17 +161,33 @@
         'Tools, systems, and technical skills I build and experiment with every day.',
       'stack.python': 'Cryptography · AI · Bots',
       'stack.linux': 'Ubuntu · CLI · Automation',
-      'stack.html': 'Semantics · Accessibility',
-      'stack.css': 'Responsive · UI Design',
-      'stack.js': 'ES6+ · DOM · Interactivity',
-      'stack.git': 'Version control · Pages',
+      'stack.frontend.name': 'Frontend / Web',
+      'stack.frontend': 'HTML5 · CSS3 · JavaScript',
+      'stack.next': 'Tailwind CSS · PWA · OAuth',
+      'stack.data': 'REST · Gemini · Telegram Bot',
+      'stack.git': 'Actions · Pages · Versioning',
       'stack.flask.name': 'Flask / Networking',
-      'stack.flask': 'APIs · Wireshark · Security',
-      'stack.iot': 'LoRa · Sensors · Edge IoT',
+      'stack.flask': 'Wireshark · ApacheBench · RSA',
+      'stack.iot': 'LoRa · Sensors · BME280',
       'stack.3d.name': '3D Printing',
       'stack.3d': 'CAD · PETG / PLA · Enclosures',
-      'stack.lang.name': 'English (advanced level)',
-      'stack.lang': 'Documentation · Technical',
+      'modal.eyebrow': 'BIE · Phase 1 · Isolated local network',
+      'modal.title': 'Technical summary — Experimental audit',
+      'modal.intro':
+        'Initial results recorded on the isolated testbench (Raspberry Pi 5, Heltec WiFi LoRa 32 V4 ESP32-S3, BME280 sensor, and Flask server) prior to adding end-to-end encryption.',
+      'modal.m1.label': 'Passive sniffing · Wireshark',
+      'modal.m1.val': '27.7 °C / 38%',
+      'modal.m1.desc': 'Plaintext sensor reading intercepted directly in the PCAP capture.',
+      'modal.m2.label': 'Injection · Flask',
+      'modal.m2.val': '99.9 °C',
+      'modal.m2.desc': 'Spoofed payload accepted by the endpoint without cryptographic signature.',
+      'modal.m3.label': 'DoS stress · ApacheBench',
+      'modal.m3.val': '552.92 req/s',
+      'modal.m3.desc': 'Sustained request rate against the gateway on the isolated LAN.',
+      'modal.note':
+        'Phase 2 in progress: latency and CPU benchmarks with RSA-OAEP (1024 / 2048 / 4096-bit).',
+      'modal.close': 'Close',
+      'aria.modal.close': 'Close technical summary',
       'contact.title': 'Contact',
       'contact.subtitle':
         'Open to technical collaborations, research projects, web development, and engineering challenges.',
@@ -214,6 +256,10 @@
     }
     if (menuToggle) {
       menuToggle.setAttribute('aria-label', dict['aria.menu']);
+    }
+    const closeBieModalEl = document.getElementById('close-bie-modal');
+    if (closeBieModalEl) {
+      closeBieModalEl.setAttribute('aria-label', dict['aria.modal.close']);
     }
 
     try {
@@ -334,6 +380,41 @@
         const latestDict = TRANSLATIONS[currentLang] || TRANSLATIONS.es;
         copyEmailBtn.textContent = latestDict['contact.copy'];
       }, 1800);
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     Technical Summary Modal (BIE Phase 1)
+     ------------------------------------------------------------------------ */
+  const bieModal = document.getElementById('bie-modal');
+  const openBieBtn = document.getElementById('open-bie-modal');
+  const closeBieBtn = document.getElementById('close-bie-modal');
+  const closeBieFooterBtn = document.getElementById('close-bie-modal-btn');
+
+  if (bieModal && openBieBtn) {
+    openBieBtn.addEventListener('click', () => {
+      if (typeof bieModal.showModal === 'function') {
+        bieModal.showModal();
+      } else {
+        bieModal.setAttribute('open', '');
+      }
+    });
+
+    const closeModal = () => {
+      if (typeof bieModal.close === 'function') {
+        bieModal.close();
+      } else {
+        bieModal.removeAttribute('open');
+      }
+    };
+
+    if (closeBieBtn) closeBieBtn.addEventListener('click', closeModal);
+    if (closeBieFooterBtn) closeBieFooterBtn.addEventListener('click', closeModal);
+
+    bieModal.addEventListener('click', (event) => {
+      if (event.target === bieModal) {
+        closeModal();
+      }
     });
   }
 })();
