@@ -34,7 +34,7 @@
       'pos.title': 'Personal OS',
       'pos.desc':
         'Workspace PWA full-stack de productividad y estudio con editor de apuntes (LaTeX/KaTeX), visor PDF integrado, flashcards con repetición espaciada FSRS-5, agente IA y sincronización mediante Google OAuth sobre Supabase.',
-      'p2.title': 'Tu Aliado Digital',
+      'p2.title': 'Kabbabe Studio',
       'p2.link': 'Ver sitio ↗',
       'p2.desc':
         'Proyecto propio de desarrollo web y SEO local para pequeños negocios de Soria (con demos reales como Café Bar Rivoli y NEO-CUT).',
@@ -131,7 +131,7 @@
       'pos.title': 'Personal OS',
       'pos.desc':
         'Full-stack PWA workspace for productivity and studying featuring a LaTeX/KaTeX note editor, built-in PDF viewer, FSRS-5 spaced-repetition flashcards, an AI agent, and Google OAuth sync powered by Supabase.',
-      'p2.title': 'Tu Aliado Digital',
+      'p2.title': 'Kabbabe Studio',
       'p2.link': 'Live site ↗',
       'p2.desc':
         'Independent web development and local SEO project for small businesses in Soria (with live demos such as Café Bar Rivoli and NEO-CUT).',
