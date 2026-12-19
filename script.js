@@ -11,6 +11,7 @@
       'page.title': 'Elías Martín Kabbabe — Portfolio Técnico',
       'skip': 'Saltar al contenido',
       'nav.projects': 'Proyectos',
+      'nav.about': 'Trayectoria',
       'nav.stack': 'Stack',
       'nav.contact': 'Contacto',
       'hero.badge': 'Soria, España · BIE / PIIECYL',
@@ -22,7 +23,9 @@
       'projects.subtitle':
         'Investigación aplicada, sistemas distribuidos, automatización con IA y prototipado físico.',
       'p1.badge': 'Destacado',
-      'p1.title': 'Criptografía RSA en nodos IoT agroforestales (BIE · UVa)',
+      'p1.title': 'Criptografía RSA en nodos IoT agroforestales',
+      'p1.disclaimer': '* diagrama conceptual · datos reales en ene. 2027',
+      'p1.attacks': 'Sniffing · MitM · Inyección · DoS',
       'p1.desc':
         'Investigación aplicada junto a la EIFAB (Universidad de Valladolid) y candidatura PIIECYL sobre escalabilidad (1024/2048/4096 bits), rendimiento y auditoría de ataques (Sniffing, MitM, inyección y DoS) en Raspberry Pi 5, Heltec WiFi LoRa 32 V4 (ESP32-S3) y BME280.',
       'p2.title': 'Tu Aliado Digital',
@@ -37,11 +40,22 @@
       'p4.desc':
         'Diseño y fabricación aditiva en PETG y PLA de carcasas estancas para electrónica en exterior y prototipado técnico.',
       'p4.tag.3d': 'Impresión 3D',
+      'about.title': 'Sobre mí y Trayectoria',
+      'about.subtitle': 'Contexto académico, objetivo universitario y enfoque técnico.',
+      'about.edu.label': '2025 – 2027 · Formación',
+      'about.edu.value':
+        'Bachillerato de Investigación y Excelencia (BIE), IES Politécnico de Soria · Colaboración con la EIFAB (Universidad de Valladolid) y candidatura PIIECYL.',
+      'about.goal.label': '2027 · Objetivo',
+      'about.goal.value': 'Rumbo a Ingeniería Informática / Matemáticas.',
+      'about.lang.label': 'Idiomas',
+      'about.lang.value': 'Español (nativo) · Inglés (preparando Cambridge C1 Advanced).',
+      'about.human':
+        '«Fuera de la pantalla juego al balonmano en Soria y disfruto entendiendo cómo funcionan las cosas desde el hardware hasta el código.»',
       'stack.title': 'Stack Técnico',
       'stack.subtitle':
         'Herramientas, sistemas y competencias técnicas con las que construyo y experimento a diario.',
       'stack.python': 'Criptografía · IA · Bots',
-      'stack.linux': 'CLI · Servicios · Automatización',
+      'stack.linux': 'Ubuntu · CLI · Automatización',
       'stack.html': 'Semántica · Accesibilidad',
       'stack.css': 'Responsive · Diseño UI',
       'stack.js': 'ES6+ · DOM · Interactividad',
@@ -70,6 +84,7 @@
       'page.title': 'Elías Martín Kabbabe — Technical Portfolio',
       'skip': 'Skip to content',
       'nav.projects': 'Projects',
+      'nav.about': 'About',
       'nav.stack': 'Stack',
       'nav.contact': 'Contact',
       'hero.badge': 'Soria, Spain · BIE / PIIECYL',
@@ -81,7 +96,9 @@
       'projects.subtitle':
         'Applied research, distributed systems, AI automation, and physical prototyping.',
       'p1.badge': 'Featured',
-      'p1.title': 'RSA Cryptography on Agroforestry IoT Nodes (BIE · UVa)',
+      'p1.title': 'RSA Cryptography on Agroforestry IoT Nodes',
+      'p1.disclaimer': '* conceptual diagram · real data in Jan. 2027',
+      'p1.attacks': 'Sniffing · MitM · Injection · DoS',
       'p1.desc':
         'Applied research with EIFAB (University of Valladolid) and PIIECYL candidacy evaluating scalability (1024/2048/4096-bit), performance, and attack auditing (Sniffing, MitM, injection, and DoS) on Raspberry Pi 5, Heltec WiFi LoRa 32 V4 (ESP32-S3), and BME280.',
       'p2.title': 'Tu Aliado Digital',
@@ -96,11 +113,22 @@
       'p4.desc':
         'Design and additive manufacturing in PETG and PLA of weatherproof enclosures for outdoor electronics and technical prototyping.',
       'p4.tag.3d': '3D Printing',
+      'about.title': 'About & Background',
+      'about.subtitle': 'Academic background, university path, and engineering mindset.',
+      'about.edu.label': '2025 – 2027 · Education',
+      'about.edu.value':
+        'Research & Excellence Baccalaureate (BIE), IES Politécnico de Soria · Research collaboration with EIFAB (University of Valladolid) and PIIECYL candidacy.',
+      'about.goal.label': '2027 · Goal',
+      'about.goal.value': 'Heading toward Computer Engineering / Mathematics.',
+      'about.lang.label': 'Languages',
+      'about.lang.value': 'Spanish (native) · English (preparing for Cambridge C1 Advanced).',
+      'about.human':
+        '“Away from the screen I play handball in Soria and enjoy understanding how things work from hardware all the way up to code.”',
       'stack.title': 'Tech Stack',
       'stack.subtitle':
         'Tools, systems, and technical skills I build and experiment with every day.',
       'stack.python': 'Cryptography · AI · Bots',
-      'stack.linux': 'CLI · Services · Automation',
+      'stack.linux': 'Ubuntu · CLI · Automation',
       'stack.html': 'Semantics · Accessibility',
       'stack.css': 'Responsive · UI Design',
       'stack.js': 'ES6+ · DOM · Interactivity',

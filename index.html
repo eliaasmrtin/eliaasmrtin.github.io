@@ -9,14 +9,25 @@
     content="Portfolio técnico de Elías Martín Kabbabe. Estudiante de 2º de Bachillerato de Investigación y Excelencia (BIE) en Soria, rumbo a Ingeniería Informática y Matemáticas. Criptografía aplicada, IoT, Linux, IA y desarrollo web."
   />
 
-  <!-- Open Graph -->
+  <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Elías Martín Kabbabe" />
+  <meta property="og:locale" content="es_ES" />
   <meta property="og:title" content="Elías Martín Kabbabe — Portfolio Técnico" />
   <meta
     property="og:description"
     content="Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
   />
   <meta property="og:url" content="https://eliaasmrtin.github.io/" />
+  <!-- Añade assets/images/og-preview.png (1200x630) y descomenta para vista previa con imagen en WhatsApp/LinkedIn:
+  <meta property="og:image" content="https://eliaasmrtin.github.io/assets/images/og-preview.png" />
+  -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Elías Martín Kabbabe — Portfolio Técnico" />
+  <meta
+    name="twitter:description"
+    content="Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
+  />
 
   <!-- Inline SVG Favicon -->
   <link
@@ -60,6 +71,7 @@
 
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#trayectoria" data-i18n="nav.about">Trayectoria</a>
         <a href="#stack" data-i18n="nav.stack">Stack</a>
         <a href="#contacto" data-i18n="nav.contact">Contacto</a>
       </nav>
@@ -113,6 +125,7 @@
     <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil" hidden>
       <div class="container mobile-nav-inner">
         <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#trayectoria" data-i18n="nav.about">Trayectoria</a>
         <a href="#stack" data-i18n="nav.stack">Stack</a>
         <a href="#contacto" data-i18n="nav.contact">Contacto</a>
       </div>
@@ -205,10 +218,13 @@
                   <span data-i18n="p1.badge">Destacado</span>
                 </span>
                 <span class="mono muted-meta">BIE · UVa · PIIECYL</span>
+                <!-- En febrero, descomenta para enlazar la memoria/caso:
+                <a href="https://github.com/eliaasmrtin" target="_blank" rel="noopener noreferrer" class="project-link mono">Ver memoria / caso ↗</a>
+                -->
               </div>
 
               <h3 class="project-title" data-i18n="p1.title">
-                Criptografía RSA en nodos IoT agroforestales (BIE · UVa)
+                Criptografía RSA en nodos IoT agroforestales
               </h3>
 
               <p class="project-desc" data-i18n="p1.desc">
@@ -261,8 +277,11 @@
                   <text x="34" y="200" fill="currentColor" fill-opacity="0.55" font-family="JetBrains Mono, monospace" font-size="9">4096-bit</text>
                   <rect x="98" y="191" width="276" height="10" rx="3" fill="#818cf8" fill-opacity="0.9"/>
 
-                  <text x="34" y="228" fill="currentColor" fill-opacity="0.4" font-family="JetBrains Mono, monospace" font-size="8.5">Sniffing · MitM · Inyección · DoS</text>
+                  <text x="34" y="228" fill="currentColor" fill-opacity="0.4" font-family="JetBrains Mono, monospace" font-size="8.5" data-i18n="p1.attacks">Sniffing · MitM · Inyección · DoS</text>
                 </svg>
+                <p class="media-disclaimer mono" data-i18n="p1.disclaimer">
+                  * diagrama conceptual · datos reales en ene. 2027
+                </p>
               </div>
             </div>
           </article>
@@ -355,6 +374,16 @@
                   <h3 class="project-title" data-i18n="p3.title">
                     Bot Cazachollos con IA (flipping_bot)
                   </h3>
+                  <!-- Cuando el repo sea público (sin .env), descomenta:
+                  <a
+                    href="https://github.com/eliaasmrtin/flipping_bot"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link mono"
+                  >
+                    Ver repo ↗
+                  </a>
+                  -->
                 </div>
 
                 <p class="project-desc" data-i18n="p3.desc">
@@ -413,11 +442,60 @@
       </div>
     </section>
 
+    <!-- 3. Sobre mí / Trayectoria -->
+    <section class="section" id="trayectoria">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index mono">02 //</span>
+          <div>
+            <h2 class="section-title" data-i18n="about.title">Sobre mí y Trayectoria</h2>
+            <p class="section-desc" data-i18n="about.subtitle">
+              Contexto académico, objetivo universitario y enfoque técnico.
+            </p>
+          </div>
+        </header>
+
+        <div class="about-card reveal">
+          <dl class="about-list">
+            <div class="about-row">
+              <dt class="about-key mono" data-i18n="about.edu.label">2025 – 2027 · Formación</dt>
+              <dd class="about-value" data-i18n="about.edu.value">
+                Bachillerato de Investigación y Excelencia (BIE), IES Politécnico de Soria · Colaboración con la EIFAB (Universidad de Valladolid) y candidatura PIIECYL.
+              </dd>
+            </div>
+
+            <div class="about-row">
+              <dt class="about-key mono" data-i18n="about.goal.label">2027 · Objetivo</dt>
+              <dd class="about-value" data-i18n="about.goal.value">
+                Rumbo a Ingeniería Informática / Matemáticas.
+              </dd>
+            </div>
+
+            <div class="about-row">
+              <dt class="about-key mono" data-i18n="about.lang.label">Idiomas</dt>
+              <dd class="about-value" data-i18n="about.lang.value">
+                Español (nativo) · Inglés (preparando Cambridge C1 Advanced).
+              </dd>
+            </div>
+          </dl>
+
+          <div class="about-footer">
+            <p class="about-note" data-i18n="about.human">
+              «Fuera de la pantalla juego al balonmano en Soria y disfruto entendiendo cómo funcionan las cosas desde el hardware hasta el código.»
+            </p>
+            <!-- Para febrero/marzo, guarda tu CV en assets/cv-elias-martin-kabbabe.pdf y descomenta:
+            <a href="assets/cv-elias-martin-kabbabe.pdf" download class="btn btn-secondary mono">Descargar CV (PDF) ↓</a>
+            -->
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 3. Stack Técnico -->
     <section class="section" id="stack">
       <div class="container">
         <header class="section-header reveal">
-          <span class="section-index mono">02 //</span>
+          <span class="section-index mono">03 //</span>
           <div>
             <h2 class="section-title" data-i18n="stack.title">Stack Técnico</h2>
             <p class="section-desc" data-i18n="stack.subtitle">
@@ -434,10 +512,8 @@
                 <path d="M12 21c2.5 0 4-1 4-3v-2h-5v-1h6c2 0 3.5-1.5 3.5-3.5S19 8 17 8h-1v2c0 1.5-1.2 2.5-3 2.5H9c-1.5 0-2.5 1-2.5 2.5V18c0 2 1.5 3 3.5 3z"></path>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name">Python</h3>
-              <p class="stack-detail mono" data-i18n="stack.python">Criptografía · IA · Bots</p>
-            </div>
+            <h3 class="stack-name">Python</h3>
+            <p class="stack-detail mono" data-i18n="stack.python">Criptografía · IA · Bots</p>
           </li>
 
           <li class="stack-card reveal">
@@ -447,10 +523,8 @@
                 <line x1="12" y1="19" x2="20" y2="19"></line>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name">Linux (Ubuntu / Bash)</h3>
-              <p class="stack-detail mono" data-i18n="stack.linux">CLI · Servicios · Automatización</p>
-            </div>
+            <h3 class="stack-name">Linux / Bash</h3>
+            <p class="stack-detail mono" data-i18n="stack.linux">Ubuntu · CLI · Automatización</p>
           </li>
 
           <li class="stack-card reveal">
@@ -460,10 +534,8 @@
                 <polyline points="8 6 2 12 8 18"></polyline>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name">HTML5</h3>
-              <p class="stack-detail mono" data-i18n="stack.html">Semántica · Accesibilidad</p>
-            </div>
+            <h3 class="stack-name">HTML5</h3>
+            <p class="stack-detail mono" data-i18n="stack.html">Semántica · Accesibilidad</p>
           </li>
 
           <li class="stack-card reveal">
@@ -473,10 +545,8 @@
                 <path d="M9 9h6v6H9z"></path>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name">CSS3</h3>
-              <p class="stack-detail mono" data-i18n="stack.css">Responsive · Diseño UI</p>
-            </div>
+            <h3 class="stack-name">CSS3</h3>
+            <p class="stack-detail mono" data-i18n="stack.css">Responsive · Diseño UI</p>
           </li>
 
           <li class="stack-card reveal">
@@ -486,10 +556,8 @@
                 <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name">JavaScript</h3>
-              <p class="stack-detail mono" data-i18n="stack.js">ES6+ · DOM · Interactividad</p>
-            </div>
+            <h3 class="stack-name">JavaScript</h3>
+            <p class="stack-detail mono" data-i18n="stack.js">ES6+ · DOM · Interactividad</p>
           </li>
 
           <li class="stack-card reveal">
@@ -501,10 +569,8 @@
                 <line x1="6" y1="9" x2="6" y2="21"></line>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name">Git &amp; GitHub</h3>
-              <p class="stack-detail mono" data-i18n="stack.git">Control de versiones · Pages</p>
-            </div>
+            <h3 class="stack-name">Git &amp; GitHub</h3>
+            <p class="stack-detail mono" data-i18n="stack.git">Control de versiones · Pages</p>
           </li>
 
           <li class="stack-card reveal">
@@ -516,10 +582,8 @@
                 <line x1="6" y1="17" x2="6.01" y2="17"></line>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name" data-i18n="stack.flask.name">Flask / Redes</h3>
-              <p class="stack-detail mono" data-i18n="stack.flask">APIs · Wireshark · Seguridad</p>
-            </div>
+            <h3 class="stack-name" data-i18n="stack.flask.name">Flask / Redes</h3>
+            <p class="stack-detail mono" data-i18n="stack.flask">APIs · Wireshark · Seguridad</p>
           </li>
 
           <li class="stack-card reveal">
@@ -529,10 +593,8 @@
                 <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name">Raspberry Pi &amp; ESP32</h3>
-              <p class="stack-detail mono" data-i18n="stack.iot">LoRa · Sensores · Edge IoT</p>
-            </div>
+            <h3 class="stack-name">Raspberry Pi &amp; ESP32</h3>
+            <p class="stack-detail mono" data-i18n="stack.iot">LoRa · Sensores · Edge IoT</p>
           </li>
 
           <li class="stack-card reveal">
@@ -543,10 +605,8 @@
                 <path d="M3 17l9 5 9-5"></path>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name" data-i18n="stack.3d.name">Impresión 3D</h3>
-              <p class="stack-detail mono" data-i18n="stack.3d">CAD · PETG / PLA · Carcasas</p>
-            </div>
+            <h3 class="stack-name" data-i18n="stack.3d.name">Impresión 3D</h3>
+            <p class="stack-detail mono" data-i18n="stack.3d">CAD · PETG / PLA · Carcasas</p>
           </li>
 
           <li class="stack-card reveal">
@@ -557,10 +617,8 @@
                 <path d="M12 3a14.5 14.5 0 0 1 0 18 14.5 14.5 0 0 1 0-18z"></path>
               </svg>
             </div>
-            <div>
-              <h3 class="stack-name" data-i18n="stack.lang.name">Inglés (nivel avanzado)</h3>
-              <p class="stack-detail mono" data-i18n="stack.lang">Documentación · Técnico</p>
-            </div>
+            <h3 class="stack-name" data-i18n="stack.lang.name">Inglés (nivel avanzado)</h3>
+            <p class="stack-detail mono" data-i18n="stack.lang">Documentación · Técnico</p>
           </li>
         </ul>
       </div>
@@ -570,7 +628,7 @@
     <section class="section" id="contacto">
       <div class="container">
         <header class="section-header reveal">
-          <span class="section-index mono">03 //</span>
+          <span class="section-index mono">04 //</span>
           <div>
             <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
             <p class="section-desc" data-i18n="contact.subtitle">
