@@ -721,7 +721,16 @@ button {
   font-size: 0.9125rem;
   line-height: 1.6;
   color: var(--text-secondary);
-  max-width: 68ch;
+  flex: 1 1 360px;
+  max-width: 60ch;
+}
+
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
 }
 
 /* Stack Grid */

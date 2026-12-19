@@ -18,6 +18,7 @@
       'hero.subtitle':
         'Estudiante de 2º de Bachillerato de Investigación y Excelencia (BIE) en Soria, rumbo a Ingeniería Informática y Matemáticas. Criptografía aplicada, IoT, Linux, IA y desarrollo web.',
       'hero.cta.projects': 'Ver proyectos',
+      'hero.cta.cv': 'CV',
       'hero.cta.contact': 'Contacto',
       'projects.title': 'Proyectos Destacados',
       'projects.subtitle':
@@ -51,6 +52,8 @@
       'about.lang.value': 'Español (nativo) · Inglés (preparando Cambridge C1 Advanced).',
       'about.human':
         '«Fuera de la pantalla juego al balonmano en Soria y disfruto entendiendo cómo funcionan las cosas desde el hardware hasta el código.»',
+      'about.cv.view': 'Ver CV ↗',
+      'about.cv.download': 'Descargar CV (PDF)',
       'stack.title': 'Stack Técnico',
       'stack.subtitle':
         'Herramientas, sistemas y competencias técnicas con las que construyo y experimento a diario.',
@@ -91,6 +94,7 @@
       'hero.subtitle':
         '2nd-year Research and Excellence Baccalaureate (BIE) student in Soria, heading toward Computer Engineering and Mathematics. Applied cryptography, IoT, Linux, AI, and web development.',
       'hero.cta.projects': 'View projects',
+      'hero.cta.cv': 'CV',
       'hero.cta.contact': 'Contact',
       'projects.title': 'Featured Projects',
       'projects.subtitle':
@@ -124,6 +128,8 @@
       'about.lang.value': 'Spanish (native) · English (preparing for Cambridge C1 Advanced).',
       'about.human':
         '“Away from the screen I play handball in Soria and enjoy understanding how things work from hardware all the way up to code.”',
+      'about.cv.view': 'View CV ↗',
+      'about.cv.download': 'Download CV (PDF)',
       'stack.title': 'Tech Stack',
       'stack.subtitle':
         'Tools, systems, and technical skills I build and experiment with every day.',
