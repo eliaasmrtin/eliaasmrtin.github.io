@@ -8,7 +8,7 @@
 
   const TRANSLATIONS = {
     es: {
-      'page.title': 'Elías Martín Kabbabe — Portfolio Técnico',
+      'page.title': 'Elías Martín — Portfolio Técnico (Elías Martín Kabbabe)',
       'skip': 'Saltar al contenido',
       'nav.projects': 'Proyectos',
       'nav.about': 'Trayectoria',
@@ -105,7 +105,7 @@
       'aria.menu': 'Abrir menú'
     },
     en: {
-      'page.title': 'Elías Martín Kabbabe — Technical Portfolio',
+      'page.title': 'Elías Martín — Technical Portfolio (Elías Martín Kabbabe)',
       'skip': 'Skip to content',
       'nav.projects': 'Projects',
       'nav.about': 'About',

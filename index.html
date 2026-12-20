@@ -3,53 +3,126 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Elías Martín Kabbabe — Portfolio Técnico</title>
+  <title>Elías Martín — Portfolio Técnico (Elías Martín Kabbabe)</title>
   <meta
     name="description"
-    content="Portfolio técnico de Elías Martín Kabbabe. Estudiante de 2º de Bachillerato de Investigación y Excelencia (BIE) en Soria, rumbo a Ingeniería Informática y Matemáticas. Criptografía aplicada, IoT, Linux, IA y desarrollo web."
+    content="Portfolio técnico de Elías Martín (Elías Martín Kabbabe), estudiante BIE en Soria. Criptografía RSA en IoT, Linux, IA, Python y desarrollo web."
   />
+  <meta name="author" content="Elías Martín Kabbabe" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0b0f19" />
 
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Elías Martín Kabbabe" />
+  <meta property="og:site_name" content="Elías Martín" />
   <meta property="og:locale" content="es_ES" />
-  <meta property="og:title" content="Elías Martín Kabbabe — Portfolio Técnico" />
+  <meta property="og:title" content="Elías Martín — Portfolio Técnico (Elías Martín Kabbabe)" />
   <meta
     property="og:description"
-    content="Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
+    content="Portfolio técnico de Elías Martín (Elías Martín Kabbabe). Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
   />
   <meta property="og:url" content="https://eliasmartin.me/" />
-  <!-- Añade assets/images/og-preview.png (1200x630) y descomenta para vista previa con imagen en WhatsApp/LinkedIn:
   <meta property="og:image" content="https://eliasmartin.me/assets/images/og-preview.png" />
-  -->
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Elías Martín (Elías Martín Kabbabe) — Portfolio Técnico" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Elías Martín Kabbabe — Portfolio Técnico" />
+  <meta name="twitter:title" content="Elías Martín — Portfolio Técnico (Elías Martín Kabbabe)" />
   <meta
     name="twitter:description"
-    content="Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
+    content="Portfolio técnico de Elías Martín (Elías Martín Kabbabe). Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
   />
+  <meta name="twitter:image" content="https://eliasmartin.me/assets/images/og-preview.png" />
+  <meta name="twitter:image:alt" content="Elías Martín (Elías Martín Kabbabe) — Portfolio Técnico" />
 
   <link rel="canonical" href="https://eliasmartin.me/" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Elías Martín Kabbabe",
-    "url": "https://eliasmartin.me/",
-    "jobTitle": "Estudiante BIE · Desarrollo Web, Python & IoT",
-    "homeLocation": { "@type": "Place", "name": "Soria, España" },
-    "sameAs": [
-      "https://github.com/eliaasmrtin",
-      "https://www.linkedin.com/in/elias-martin-kabbabe",
-      "https://eliasmartin.me/kabbabe-studio/"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://eliasmartin.me/#website",
+        "url": "https://eliasmartin.me/",
+        "name": "Elías Martín",
+        "alternateName": [
+          "Elías Martín Kabbabe",
+          "eliasmartin.me"
+        ],
+        "inLanguage": ["es", "en"],
+        "publisher": {
+          "@id": "https://eliasmartin.me/#person"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://eliasmartin.me/#profilepage",
+        "url": "https://eliasmartin.me/",
+        "name": "Elías Martín — Portfolio Técnico",
+        "isPartOf": {
+          "@id": "https://eliasmartin.me/#website"
+        },
+        "mainEntity": {
+          "@id": "https://eliasmartin.me/#person"
+        },
+        "primaryImageOfPage": "https://eliasmartin.me/assets/images/og-preview.png"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://eliasmartin.me/#person",
+        "name": "Elías Martín Kabbabe",
+        "givenName": "Elías",
+        "familyName": "Martín Kabbabe",
+        "alternateName": [
+          "Elías Martín",
+          "Elias Martin",
+          "Elias Martin Kabbabe",
+          "eliaasmrtin"
+        ],
+        "url": "https://eliasmartin.me/",
+        "image": "https://eliasmartin.me/assets/images/og-preview.png",
+        "email": "mailto:hola@eliasmartin.me",
+        "jobTitle": "Estudiante BIE · Desarrollo Web, Python, IA & IoT",
+        "description": "Portfolio técnico de Elías Martín (Elías Martín Kabbabe), estudiante de Bachillerato de Investigación y Excelencia en Soria enfocado en criptografía aplicada, IoT, Linux, IA y desarrollo web.",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Soria, España"
+        },
+        "affiliation": [
+          {
+            "@type": "EducationalOrganization",
+            "name": "IES Politécnico de Soria"
+          }
+        ],
+        "knowsAbout": [
+          "Criptografía RSA",
+          "IoT",
+          "ESP32",
+          "Raspberry Pi",
+          "Python",
+          "Linux",
+          "Inteligencia Artificial",
+          "Desarrollo Web",
+          "SEO"
+        ],
+        "sameAs": [
+          "https://github.com/eliaasmrtin",
+          "https://www.linkedin.com/in/elias-martin-kabbabe/",
+          "https://kabbabe.studio/"
+        ]
+      }
     ]
   }
   </script>
 
   <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
-  <link rel="apple-touch-icon" sizes="192x192" href="/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
 
   <!-- Prevent theme flash before stylesheet loads -->
   <script>
@@ -178,7 +251,7 @@
           <a
             href="https://github.com/eliaasmrtin"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="me noopener noreferrer"
             class="btn btn-secondary"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -190,7 +263,7 @@
           <a
             href="https://www.linkedin.com/in/elias-martin-kabbabe/"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="me noopener noreferrer"
             class="btn btn-secondary"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -424,7 +497,7 @@
                 <div class="project-header-row">
                   <h3 class="project-title" data-i18n="p2.title">Kabbabe Studio</h3>
                   <a
-                    href="https://eliasmartin.me/kabbabe-studio/"
+                    href="https://kabbabe.studio/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="project-link mono"
@@ -790,7 +863,7 @@
             <a
               href="https://github.com/eliaasmrtin"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               class="btn btn-secondary"
             >
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -802,7 +875,7 @@
             <a
               href="https://www.linkedin.com/in/elias-martin-kabbabe/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               class="btn btn-secondary"
             >
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
