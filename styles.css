@@ -1011,13 +1011,13 @@ button {
 }
 
 /* Scroll Reveal */
-.reveal {
+html.js-enabled .reveal {
   opacity: 0;
   transform: translateY(14px);
   transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.reveal.is-visible {
+html.js-enabled .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -1027,8 +1027,8 @@ button {
     scroll-behavior: auto;
   }
 
-  .reveal,
-  .reveal.is-visible {
+  html.js-enabled .reveal,
+  html.js-enabled .reveal.is-visible {
     opacity: 1;
     transform: none;
     transition: none;

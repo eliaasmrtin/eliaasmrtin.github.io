@@ -3,43 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Elías Martín — Portfolio Técnico (Elías Martín Kabbabe)</title>
+  <title>Elías Martín Kabbabe — Portfolio Técnico | IoT, IA y Web</title>
   <meta
     name="description"
-    content="Portfolio técnico de Elías Martín (Elías Martín Kabbabe), estudiante BIE en Soria. Criptografía RSA en IoT, Linux, IA, Python y desarrollo web."
+    content="Portfolio técnico de Elías Martín Kabbabe (Elías Martín) en Soria. Proyectos de criptografía RSA en IoT, Python, IA, Linux, Next.js y desarrollo web."
   />
   <meta name="author" content="Elías Martín Kabbabe" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="theme-color" content="#0b0f19" />
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f1f2f5" media="(prefers-color-scheme: light)" />
 
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Elías Martín" />
   <meta property="og:locale" content="es_ES" />
-  <meta property="og:title" content="Elías Martín — Portfolio Técnico (Elías Martín Kabbabe)" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Elías Martín Kabbabe — Portfolio Técnico | IoT, IA y Web" />
   <meta
     property="og:description"
-    content="Portfolio técnico de Elías Martín (Elías Martín Kabbabe). Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
+    content="Portfolio técnico de Elías Martín Kabbabe (Elías Martín) en Soria. Proyectos de criptografía RSA en IoT, Python, IA, Linux, Next.js y desarrollo web."
   />
   <meta property="og:url" content="https://eliasmartin.me/" />
   <meta property="og:image" content="https://eliasmartin.me/assets/images/og-preview.png" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Elías Martín (Elías Martín Kabbabe) — Portfolio Técnico" />
+  <meta property="og:image:alt" content="Elías Martín Kabbabe — Portfolio Técnico" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Elías Martín — Portfolio Técnico (Elías Martín Kabbabe)" />
+  <meta name="twitter:url" content="https://eliasmartin.me/" />
+  <meta name="twitter:title" content="Elías Martín Kabbabe — Portfolio Técnico | IoT, IA y Web" />
   <meta
     name="twitter:description"
-    content="Portfolio técnico de Elías Martín (Elías Martín Kabbabe). Criptografía aplicada, IoT agroforestal, Linux, IA y desarrollo web."
+    content="Portfolio técnico de Elías Martín Kabbabe (Elías Martín) en Soria. Proyectos de criptografía RSA en IoT, Python, IA, Linux, Next.js y desarrollo web."
   />
   <meta name="twitter:image" content="https://eliasmartin.me/assets/images/og-preview.png" />
-  <meta name="twitter:image:alt" content="Elías Martín (Elías Martín Kabbabe) — Portfolio Técnico" />
+  <meta name="twitter:image:alt" content="Elías Martín Kabbabe — Portfolio Técnico" />
 
   <link rel="canonical" href="https://eliasmartin.me/" />
+  <link rel="alternate" hreflang="es" href="https://eliasmartin.me/" />
+  <link rel="alternate" hreflang="x-default" href="https://eliasmartin.me/" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "ImageObject",
+        "@id": "https://eliasmartin.me/#primaryimage",
+        "url": "https://eliasmartin.me/assets/images/og-preview.png",
+        "width": 1200,
+        "height": 630,
+        "caption": "Elías Martín Kabbabe — Portfolio Técnico"
+      },
       {
         "@type": "WebSite",
         "@id": "https://eliasmartin.me/#website",
@@ -49,6 +63,7 @@
           "Elías Martín Kabbabe",
           "eliasmartin.me"
         ],
+        "description": "Portfolio técnico de Elías Martín Kabbabe (Elías Martín) en Soria. Proyectos de criptografía RSA en IoT, Python, IA, Linux, Next.js y desarrollo web.",
         "inLanguage": ["es", "en"],
         "publisher": {
           "@id": "https://eliasmartin.me/#person"
@@ -58,14 +73,22 @@
         "@type": "ProfilePage",
         "@id": "https://eliasmartin.me/#profilepage",
         "url": "https://eliasmartin.me/",
-        "name": "Elías Martín — Portfolio Técnico",
+        "name": "Elías Martín Kabbabe — Portfolio Técnico",
+        "inLanguage": "es",
+        "dateCreated": "2026-12-15",
+        "dateModified": "2026-12-20",
         "isPartOf": {
           "@id": "https://eliasmartin.me/#website"
         },
         "mainEntity": {
           "@id": "https://eliasmartin.me/#person"
         },
-        "primaryImageOfPage": "https://eliasmartin.me/assets/images/og-preview.png"
+        "primaryImageOfPage": {
+          "@id": "https://eliasmartin.me/#primaryimage"
+        },
+        "hasPart": {
+          "@id": "https://eliasmartin.me/#projects"
+        }
       },
       {
         "@type": "Person",
@@ -80,14 +103,26 @@
           "eliaasmrtin"
         ],
         "url": "https://eliasmartin.me/",
-        "image": "https://eliasmartin.me/assets/images/og-preview.png",
+        "mainEntityOfPage": {
+          "@id": "https://eliasmartin.me/#profilepage"
+        },
+        "image": {
+          "@id": "https://eliasmartin.me/#primaryimage"
+        },
         "email": "mailto:hola@eliasmartin.me",
         "jobTitle": "Estudiante BIE · Desarrollo Web, Python, IA & IoT",
-        "description": "Portfolio técnico de Elías Martín (Elías Martín Kabbabe), estudiante de Bachillerato de Investigación y Excelencia en Soria enfocado en criptografía aplicada, IoT, Linux, IA y desarrollo web.",
+        "description": "Portfolio técnico de Elías Martín Kabbabe (Elías Martín), estudiante de Bachillerato de Investigación y Excelencia en Soria enfocado en criptografía aplicada, IoT, Linux, IA y desarrollo web.",
         "homeLocation": {
           "@type": "Place",
           "name": "Soria, España"
         },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Soria",
+          "addressRegion": "Castilla y León",
+          "addressCountry": "ES"
+        },
+        "knowsLanguage": ["es", "en"],
         "affiliation": [
           {
             "@type": "EducationalOrganization",
@@ -99,16 +134,97 @@
           "IoT",
           "ESP32",
           "Raspberry Pi",
+          "LoRa",
           "Python",
+          "Flask",
+          "Wireshark",
           "Linux",
           "Inteligencia Artificial",
           "Desarrollo Web",
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "Diseño CAD",
+          "Impresión 3D",
           "SEO"
         ],
         "sameAs": [
           "https://github.com/eliaasmrtin",
           "https://www.linkedin.com/in/elias-martin-kabbabe/",
           "https://kabbabe.studio/"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://eliasmartin.me/#projects",
+        "name": "Proyectos Destacados de Elías Martín Kabbabe",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Criptografía RSA en nodos IoT agroforestales",
+              "description": "Investigación aplicada junto a la EIFAB (Universidad de Valladolid) y candidatura PIIECYL sobre escalabilidad (1024/2048/4096 bits), rendimiento y auditoría de ataques (Sniffing, MitM, inyección y DoS) en Raspberry Pi 5, Heltec WiFi LoRa 32 V4 (ESP32-S3) y BME280.",
+              "author": {
+                "@id": "https://eliasmartin.me/#person"
+              },
+              "keywords": ["RSA", "IoT", "ESP32-S3", "Raspberry Pi 5", "LoRa", "Wireshark", "Flask"]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Personal OS",
+              "description": "Workspace PWA full-stack de productividad y estudio con editor de apuntes (LaTeX/KaTeX), visor PDF integrado, flashcards con repetición espaciada FSRS-5, agente IA y sincronización mediante Google OAuth sobre Supabase.",
+              "codeRepository": "https://github.com/eliaasmrtin/personal-OS",
+              "programmingLanguage": ["TypeScript", "Next.js"],
+              "author": {
+                "@id": "https://eliasmartin.me/#person"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebSite",
+              "name": "Kabbabe Studio",
+              "description": "Proyecto propio de desarrollo web y SEO local para pequeños negocios de Soria (con demos reales como Café Bar Rivoli y NEO-CUT).",
+              "url": "https://kabbabe.studio/",
+              "creator": {
+                "@id": "https://eliasmartin.me/#person"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Bot Cazachollos con IA (flipping_bot)",
+              "description": "Sistema modular en Python sobre Ubuntu que recopila ofertas vía IMAP, RSS y APIs, deduplica con SQLite, filtra oportunidades con Google Gemini API (JSON estructurado) y se automatiza con GitHub Actions enviando alertas a Telegram.",
+              "codeRepository": "https://github.com/eliaasmrtin/flipping_bot",
+              "programmingLanguage": "Python",
+              "author": {
+                "@id": "https://eliasmartin.me/#person"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Diseño CAD e Impresión 3D Funcional",
+              "description": "Diseño y fabricación aditiva en PETG y PLA de carcasas estancas para electrónica en exterior y prototipado técnico.",
+              "creator": {
+                "@id": "https://eliasmartin.me/#person"
+              }
+            }
+          }
         ]
       }
     ]
@@ -127,6 +243,7 @@
   <!-- Prevent theme flash before stylesheet loads -->
   <script>
     (function () {
+      document.documentElement.classList.add('js-enabled');
       try {
         var saved = localStorage.getItem('theme');
         if (saved === 'light' || saved === 'dark') {
@@ -229,18 +346,18 @@
       </div>
 
       <div class="container hero-content">
-        <div class="eyebrow reveal">
+        <div class="eyebrow">
           <span class="status-dot" aria-hidden="true"></span>
           <span class="mono" data-i18n="hero.badge">Soria, España · BIE / PIIECYL</span>
         </div>
 
-        <h1 class="hero-title reveal">Elías Martín Kabbabe</h1>
+        <h1 class="hero-title">Elías Martín Kabbabe</h1>
 
-        <p class="hero-subtitle reveal" data-i18n="hero.subtitle">
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
           Estudiante de 2º de Bachillerato de Investigación y Excelencia (BIE) en Soria, rumbo a Ingeniería Informática y Matemáticas. Criptografía aplicada, IoT, Linux, IA y desarrollo web.
         </p>
 
-        <div class="hero-actions reveal">
+        <div class="hero-actions">
           <a href="#proyectos" class="btn btn-primary">
             <span data-i18n="hero.cta.projects">Ver proyectos</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -277,6 +394,7 @@
             target="_blank"
             rel="noopener noreferrer"
             class="btn btn-secondary"
+            aria-label="Ver currículum de Elías Martín Kabbabe en PDF"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
@@ -447,6 +565,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     class="project-link mono"
+                    aria-label="Ver repositorio de Personal OS en GitHub"
                     data-i18n="repo.link"
                   >
                     Ver repo ↗
@@ -501,6 +620,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     class="project-link mono"
+                    aria-label="Visitar sitio web de Kabbabe Studio"
                     data-i18n="p2.link"
                   >
                     Ver sitio ↗
@@ -560,6 +680,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     class="project-link mono"
+                    aria-label="Ver repositorio de flipping_bot en GitHub"
                     data-i18n="repo.link"
                   >
                     Ver repo ↗
@@ -670,6 +791,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-secondary"
+                aria-label="Ver currículum de Elías Martín Kabbabe en PDF"
                 data-i18n="about.cv.view"
               >
                 Ver CV ↗
@@ -959,6 +1081,6 @@
     </div>
   </dialog>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>

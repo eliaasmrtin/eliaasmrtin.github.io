@@ -8,7 +8,9 @@
 
   const TRANSLATIONS = {
     es: {
-      'page.title': 'Elías Martín — Portfolio Técnico (Elías Martín Kabbabe)',
+      'page.title': 'Elías Martín Kabbabe — Portfolio Técnico | IoT, IA y Web',
+      'page.description':
+        'Portfolio técnico de Elías Martín Kabbabe (Elías Martín) en Soria. Proyectos de criptografía RSA en IoT, Python, IA, Linux, Next.js y desarrollo web.',
       'skip': 'Saltar al contenido',
       'nav.projects': 'Proyectos',
       'nav.about': 'Trayectoria',
@@ -105,7 +107,9 @@
       'aria.menu': 'Abrir menú'
     },
     en: {
-      'page.title': 'Elías Martín — Technical Portfolio (Elías Martín Kabbabe)',
+      'page.title': 'Elías Martín Kabbabe — Technical Portfolio | IoT, AI & Web',
+      'page.description':
+        'Technical portfolio of Elías Martín Kabbabe (Elías Martín) in Soria, Spain. Projects in RSA cryptography on IoT, Python, AI, Linux, Next.js, and web development.',
       'skip': 'Skip to content',
       'nav.projects': 'Projects',
       'nav.about': 'About',
@@ -237,6 +241,10 @@
 
     document.documentElement.lang = currentLang;
     document.title = dict['page.title'];
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && dict['page.description']) {
+      metaDesc.setAttribute('content', dict['page.description']);
+    }
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');

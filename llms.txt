@@ -1,0 +1,27 @@
+# Elías Martín Kabbabe
+
+> Portfolio técnico de Elías Martín Kabbabe (Elías Martín), estudiante de 2º de Bachillerato de Investigación y Excelencia (BIE) en el IES Politécnico de Soria (España), rumbo a Ingeniería Informática y Matemáticas.
+
+## Perfil
+- **Nombre completo**: Elías Martín Kabbabe (también conocido como Elías Martín / eliaasmrtin)
+- **Ubicación**: Soria, Castilla y León, España
+- **Formación**: BIE (2025–2027), IES Politécnico de Soria · Colaboración con la EIFAB (Universidad de Valladolid) y candidatura PIIECYL
+- **Idiomas**: Español (nativo), Inglés (B2 certificado, preparando C1 Advanced)
+- **Sitio web**: https://eliasmartin.me/
+- **CV (PDF)**: https://eliasmartin.me/assets/cv-elias-martin-kabbabe.pdf
+- **Contacto**: mailto:hola@eliasmartin.me
+- **GitHub**: https://github.com/eliaasmrtin
+- **LinkedIn**: https://www.linkedin.com/in/elias-martin-kabbabe/
+
+## Proyectos destacados
+- **Criptografía RSA en nodos IoT agroforestales**: Investigación aplicada junto a la EIFAB (Universidad de Valladolid) y candidatura PIIECYL sobre escalabilidad (1024/2048/4096 bits), rendimiento y auditoría de ataques (Sniffing, MitM, inyección y DoS) en Raspberry Pi 5, Heltec WiFi LoRa 32 V4 (ESP32-S3) y BME280.
+- **Personal OS** (https://github.com/eliaasmrtin/personal-OS): Workspace PWA full-stack de productividad y estudio construido con Next.js, TypeScript, Tailwind CSS y Supabase (Google OAuth), con editor de apuntes LaTeX/KaTeX, visor PDF, flashcards FSRS-5 y agente IA.
+- **Kabbabe Studio** (https://kabbabe.studio/): Proyecto propio de desarrollo web y SEO local para pequeños negocios de Soria (demos como Café Bar Rivoli y NEO-CUT).
+- **Bot Cazachollos con IA — flipping_bot** (https://github.com/eliaasmrtin/flipping_bot): Sistema modular en Python sobre Ubuntu que recopila ofertas vía IMAP, RSS y APIs, deduplica con SQLite, filtra con Google Gemini API y se automatiza con GitHub Actions enviando alertas a Telegram.
+- **Diseño CAD e Impresión 3D Funcional**: Diseño y fabricación aditiva en PETG y PLA de carcasas estancas para electrónica en exterior y prototipado técnico.
+
+## Stack técnico
+- **Lenguajes y Web**: Python, HTML5, CSS3, JavaScript, TypeScript, Next.js, Tailwind CSS, PWA
+- **Datos, IA y Automatización**: SQLite, Supabase, Google OAuth, REST APIs, Google Gemini API, Telegram Bot API, Git & GitHub Actions
+- **Sistemas, Seguridad e IoT**: Linux / Ubuntu, Bash, Flask, Wireshark, ApacheBench, criptografía RSA-OAEP, Raspberry Pi 5, ESP32-S3, LoRa, BME280
+- **Hardware y Prototipado**: Diseño CAD, impresión 3D (PETG / PLA)
